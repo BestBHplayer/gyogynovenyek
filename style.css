@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+}
+
+header {
+    font-size: 30px;
+    margin: 50px 50px 0px 50px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    border: 5px dashed black;
+    border-radius: 50px;
+    background-color: white;
+}
+
+nav {
+    text-align: center;
+    text-decoration: underline;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-around;
+    row-gap: 20px;
+    column-gap: 20%;
+    background-image: url(kepek/fohatter.png);
+    background-color: aqua;
+    background-size: cover;
+    max-width: 70%;
+    margin: auto;
+}
+
+a {
+    color: black;
+    background-color: purple;
+    padding: 10px 5px 10px 5px;
+    border: 2px solid pink;
+    border-radius: 30px;
+
+}
+
+body {
+    background-image: url(kepek/fohatter.png);
+    background-size: cover;
+}
+
+article {
+    border: 5px solid blue;
+    background-image: url(kepek/fohatter.png);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 40px;
+    margin: 50px 30px 50px 30px;
+    background-color: aqua;
+    background-size: cover;
+    text-align: center;
+
+
+}
+
+img {
+    max-width: 70%;
+    border-radius: 20px;
+    margin: 5px 5px 5px 5px;
+}
+
+.noveny {
+    margin: 20px 20px 20px 20px;
+    background-image: url(kepek/divhatter.png);
+    background-size: cover;
+    border-radius: 50px;
+
+}
+
+#kamilla {
+    background-color: white;
+    border: 5px solid whitesmoke;
+}
+
+#gyomber {
+    background-color: gold;
+    border: 5px solid goldenrod;
+}
+
+#levendula {
+    background-color: purple;
+    border: 5px solid pink;
+}
+
+#csalan {
+    background-color: green;
+    border: 5px solid greenyellow;
+}
+
+@media screen and (max-width: 600px) {
+    nav {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    article {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+   
+}
